@@ -5,7 +5,7 @@
 > (template `📜 Contrat d'interface`). Toute modification ultérieure passe par une PR relue
 > par les rôles concernés.
 >
-> Validé par : API ☑ · Worker ☑ · Plateforme ☑ · CI & Ops ☐
+> Validé par : API ☑ · Worker ☑ · Plateforme ☑ · CI & Ops ☑
 
 ## Ressources AWS (Floci)
 
@@ -22,6 +22,7 @@
 ## Message SQS (JSON, publié par l'API)
 
 ```json
+// exemple
 {
   "job_id": "3f2b8c1e-6a4d-4e2f-9b1a-0c7d5e8f9a12",
   "bucket": "uploads",
