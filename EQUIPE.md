@@ -2,14 +2,14 @@
 
 **Nom de l'équipe** : <nom de l'équipe>
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/marccambon/Ochestration_de_conteneur
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @MayssalounBilal | API | BILAL Maysaloon |
 | @LOGIN_WORKER | Worker | <nom prénom> |
 | @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @sohukia | CI & Ops | Digonnaux-Lanrelec Brewen |
 
 <!--
 Règles :
