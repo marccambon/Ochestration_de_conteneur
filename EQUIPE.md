@@ -6,7 +6,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @MayssalounBilal | API | Mayssaloun Bilal |
 | @marccambon | Worker | Marc Cambon |
 | @marccambon | Plateforme | Marc Cambon |
 | @sohukia | CI & Ops | Digonnaux-Lanrelec Brewen |

@@ -5,7 +5,7 @@
 # Équipe de 3 : la même personne remplace les placeholders LOGIN_INFRA et sohukia.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                     @MayssalounBilal
 
 # Rôle 2 — Worker
 /worker/                 @marccambon
@@ -20,6 +20,6 @@
 /observability/          @sohukia
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @marccambon @marccambon @sohukia
-/tests/                  @LOGIN_API @marccambon @marccambon @sohukia
-/RENDU.md                @LOGIN_API @marccambon @marccambon @sohukia
+/docs/                    @MayssalounBilal @marccambon @marccambon @sohukia
+/tests/                   @MayssalounBilal @marccambon @marccambon @sohukia
+/RENDU.md                 @MayssalounBilal @marccambon @marccambon @sohukia
