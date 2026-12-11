@@ -1,4 +1,4 @@
-# Fiche individuelle — @<login>
+# Fiche individuelle — @sohukia
 
 > Copiez ce fichier en `equipe/sohukia.md` (séquence 0) et complétez-le au fil de l'atelier.
 > Cette fiche compte dans votre note individuelle : soyez précis et honnête.
