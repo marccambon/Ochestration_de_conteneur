@@ -5,21 +5,21 @@
 # Équipe de 3 : la même personne remplace les placeholders LOGIN_INFRA et sohukia.
 
 # Rôle 1 — API
-/api/                    @MayssalounBilal
+/api/                     @MayssalounBilal
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @marccambon
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @marccambon
+/compose.yml             @marccambon
+/stack.yml               @marccambon
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @sohukia
 /observability/          @sohukia
 
 # Fichiers communs : toute l'équipe
-/docs/                   @MayssalounBilal @LOGIN_WORKER @LOGIN_INFRA @sohukia
-/tests/                  @MayssalounBilal @LOGIN_WORKER @LOGIN_INFRA @sohukia
-/RENDU.md                @MayssalounBilal @LOGIN_WORKER @LOGIN_INFRA @sohukia
+/docs/                    @MayssalounBilal @marccambon @marccambon @sohukia
+/tests/                   @MayssalounBilal @marccambon @marccambon @sohukia
+/RENDU.md                 @MayssalounBilal @marccambon @marccambon @sohukia
